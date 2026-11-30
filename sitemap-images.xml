@@ -477,4 +477,30 @@
       <image:caption>Personalized pet memorial garden stone for a cat</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://againpaws.vip/guides/pet-memorial-gift-ideas/</loc>
+    <image:image>
+      <image:loc>https://againpaws.vip/images/reviews/customer-review-ragdoll.webp</image:loc>
+      <image:title>Handmade pet memorial keepsake from a customer photo</image:title>
+      <image:caption>Real customer handmade pet memorial keepsake made from a photo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://againpaws.vip/images/product-1.webp</image:loc>
+      <image:title>Needle-felted pet portrait keepsake</image:title>
+      <image:caption>Handmade needle-felted pet portrait from a customer photo</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://againpaws.vip/guides/dog-memorial-ideas/</loc>
+    <image:image>
+      <image:loc>https://againpaws.vip/images/reviews/customer-review-corgi.webp</image:loc>
+      <image:title>Handmade dog memorial keepsake from a photo</image:title>
+      <image:caption>Real customer handmade dog memorial keepsake from a Corgi photo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://againpaws.vip/images/products/pet-memorial-garden-stone/companion.webp</image:loc>
+      <image:title>Engraved dog memorial garden stone</image:title>
+      <image:caption>Engraved dog memorial garden stone for the yard</image:caption>
+    </image:image>
+  </url>
 </urlset>
