@@ -568,4 +568,17 @@
       <image:caption>Custom handmade pet keepsake from a photo</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://againpaws.vip/guides/cat-memorial-stone/</loc>
+    <image:image>
+      <image:loc>https://againpaws.vip/images/products/pet-memorial-garden-stone/forever.webp</image:loc>
+      <image:title>Cat memorial garden stone with Forever inscription</image:title>
+      <image:caption>Cat memorial stone with a protected photo window and Forever inscription</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://againpaws.vip/images/products/pet-memorial-garden-stone/companion.webp</image:loc>
+      <image:title>Cat memorial garden stone with Companion inscription</image:title>
+      <image:caption>Outdoor cat memorial stone with Companion inscription and photo window</image:caption>
+    </image:image>
+  </url>
 </urlset>
